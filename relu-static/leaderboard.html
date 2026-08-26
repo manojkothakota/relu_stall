@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Leaderboard // RELU DSA Stall</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <a class="brand" href="index.html">
+      <svg class="relu-mark" width="26" height="26" viewBox="0 0 60 60"><path d="M4 38 L26 38 L52 8" /></svg>
+      RELU CLUB <small>LEADERBOARD</small>
+    </a>
+    <nav class="links">
+      <a href="team.html">Team Quiz</a>
+      <a href="auction.html">Auction</a>
+      <a href="index.html">Home</a>
+    </nav>
+  </div>
+
+  <div class="card">
+    <div class="row">
+      <h2 style="margin:0;">Live Standings</h2>
+      <div style="display:flex;gap:8px;">
+        <button class="secondary" id="exportBtn" style="font-size:0.7rem;">Export to Excel</button>
+        <button class="secondary" id="resetBtn" style="font-size:0.7rem;">Reset Leaderboard</button>
+      </div>
+    </div>
+    <ul class="list" id="leaderList" style="margin-top:12px;">
+      <li class="muted">No teams yet.</li>
+    </ul>
+  </div>
+
+  <footer>Stored on this device &middot; RELU Club</footer>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/[email protected]/dist/xlsx.full.min.js" onerror="this.onerror=null;this.src='https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js';"></script>
+<script src="js/store.js"></script>
+<script src="js/leaderboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Play a Set // RELU DSA Stall</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <a class="brand" href="index.html">
+      <svg class="relu-mark" width="26" height="26" viewBox="0 0 60 60"><path d="M4 38 L26 38 L52 8" /></svg>
+      RELU CLUB <small>TEAM QUIZ</small>
+    </a>
+    <nav class="links">
+      <a href="leaderboard.html">Leaderboard</a>
+      <a href="auction.html">Auction</a>
+      <a href="index.html">Home</a>
+    </nav>
+  </div>
+
+  <!-- Entry: team name + set password -->
+  <div class="card" id="entryCard">
+    <h2>Enter Your Team &amp; Set Password</h2>
+    <p class="hint">Ask the organizer for your set's password.</p>
+    <label for="teamNameInput">Team Name</label>
+    <input type="text" id="teamNameInput" placeholder="e.g. Stack Overflow">
+    <label for="setPasswordInput">Set Password</label>
+    <input type="text" id="setPasswordInput" placeholder="e.g. relu-101">
+    <div style="margin-top:16px;">
+      <button id="unlockBtn">Unlock Set &rarr;</button>
+    </div>
+  </div>
+
+  <!-- Quiz area (hidden until unlocked) -->
+  <div class="card" id="quizCard" style="display:none;">
+    <div class="row">
+      <div>
+        <span class="tag" id="setTag">SET</span>
+        <h2 style="margin-top:8px;" id="teamNameDisplay">&nbsp;</h2>
+      </div>
+      <button class="secondary" id="switchBtn" style="font-size:0.7rem;">Different team/set</button>
+    </div>
+    <div id="quizQuestions" style="margin-top:14px;"></div>
+    <div id="quizResult"></div>
+    <div id="quizActions" style="margin-top:6px;"></div>
+  </div>
+
+  <footer>10 points per correct answer &middot; RELU Club</footer>
+</div>
+
+<script src="js/quizData.js"></script>
+<script src="js/store.js"></script>
+<script src="js/team.js"></script>
+</body>
+</html>
