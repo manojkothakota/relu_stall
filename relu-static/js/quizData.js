@@ -30,144 +30,6 @@ const QUIZ_SETS = [
 
   // ============================= SET 1 =============================
   {
-    id: 1,
-    password: "relu-101",
-    scenarios: [
-      {
-        title: "📱 Instagram — College Students",
-        text: "A group of college students uses Instagram every day. They upload photos from college events and trips. They add captions and hashtags to their posts. Friends comment on posts and reply to each other. Students receive notifications when someone likes their post. They send messages to their friends through Instagram. Many students follow different people from their college. Some students follow the same person. The app needs to keep track of all these activities. Millions of users use the app every day.",
-        questions: [
-          {
-            text: "Which data structure can store photo IDs in order?",
-            options: ["Stack", "Queue", "Array", "Tree"],
-            correct: 2 // Array
-          },
-          {
-            text: "Which data structure can process notifications one by one?",
-            options: ["Tree", "Graph", "Stack", "Queue"],
-            correct: 3 // Queue
-          },
-          {
-            text: "Which data structure can represent students and their follower connections?",
-            options: ["String", "Graph", "Queue", "Array"],
-            correct: 1 // Graph
-          }
-        ]
-      },
-      {
-        title: "🎬 Movie Ticket Booking",
-        text: "A group of friends decides to watch a new movie at a cinema. They open a movie booking application on their phones. The application shows available seats in each row. Students select their seats one after another. Some students cancel their bookings later. The app also stores the names of the movies. When many people try to book tickets, requests arrive continuously. People waiting for a booking confirmation are handled in order. The cinema has different sections and rows of seats. The application needs to manage all bookings smoothly.",
-        questions: [
-          {
-            text: "Which data structure can store the available seats in each row?",
-            options: ["Tree", "Graph", "Stack", "Array"],
-            correct: 3 // Array
-          },
-          {
-            text: "Which data structure can handle booking requests in the order they arrive?",
-            options: ["Tree", "Graph", "Queue", "Stack"],
-            correct: 2 // Queue
-          },
-          {
-            text: "Which data structure is suitable for storing movie names and titles?",
-            options: ["Array", "Tree", "String", "Graph"],
-            correct: 2 // String
-          }
-        ]
-      },
-      {
-        title: "Numericals",
-        text: null,
-        questions: [
-          {
-            text: "Maximum sum of k consecutive elements. Given [20, 30, 40, 10, 50, 60], if k = 3, what is the maximum sum of 3 consecutive elements?",
-            options: ["90", "120", "150", "160"],
-            correct: 2 // 150
-          },
-          {
-            text: "Enqueue(A), Enqueue(B), Enqueue(C), Dequeue(), Enqueue(D). What is at the front?",
-            options: ["A", "D", "B", "C"],
-            correct: 1 // D
-          }
-        ]
-      }
-    ]
-  },
-
-  // ============================= SET 2 =============================
-  {
-    id: 2,
-    password: "relu-202",
-    scenarios: [
-      {
-        title: "🏫 College Student Records",
-        text: "A college wants to create a new student management system. Every student has a name, roll number, and course. The college stores students according to their admission order. New students join the college every year. Some students transfer to another course. The system should allow students to be added or removed easily. The college has departments such as CSE, ECE, and Mechanical. Each department has different courses. Each course contains different subjects. The system needs to represent this college structure.",
-        questions: [
-          {
-            text: "Which data structure is useful when students are frequently added or removed?",
-            options: ["Stack", "Queue", "Array", "Linked List"],
-            correct: 3 // Linked List
-          },
-          {
-            text: "Which data structure can represent College → Department → Course → Subject?",
-            options: ["Graph", "Tree", "Linked List", "Queue"],
-            correct: 1 // Tree
-          },
-          {
-            text: "Which data structure can store a student's name?",
-            options: ["String", "Graph", "Queue", "Array"],
-            correct: 0 // String
-          }
-        ]
-      },
-      {
-        title: "🍔 College Canteen",
-        text: "Students visit the college canteen during lunch break. Many students arrive at the same time. They stand in a line to order their food. The student who comes first should be served first. The canteen also keeps a list of available food items. Students can choose items such as dosa, burger, pizza, or juice. The canteen worker prepares orders one after another. A student may cancel the last item they added to an order. The menu contains the names and prices of food items. The system should manage the lunch rush efficiently.",
-        questions: [
-          {
-            text: "Which data structure can manage students waiting for food?",
-            options: ["String", "Graph", "Queue", "Array"],
-            correct: 2 // Queue
-          },
-          {
-            text: "Which data structure can store the food items in the menu?",
-            options: ["Array", "Tree", "Linked List", "Queue"],
-            correct: 0 // Array
-          },
-          {
-            text: "Which data structure can remove the most recently added item first?",
-            options: ["Stack", "Queue", "Linked List", "String"],
-            correct: 0 // Stack
-          }
-        ]
-      },
-      {
-        title: "Numericals",
-        text: null,
-        questions: [
-          {
-            text: "Enqueue(10), Enqueue(20), Enqueue(30), Dequeue(). Which element is removed?",
-            options: ["None", "10", "20", "30"],
-            correct: 1 // 10
-          }
-          // Note: the graph "how many nodes" numerical question from this set
-          // isn't included here because no answer was given for it — add it
-          // yourself if you want it, following the same { text, options, correct } shape.
-        ]
-      }
-    ]
-  },
-
-  // ===================================================================
-  // ADD SET 3 THROUGH SET 10 HERE using the exact pattern above.
-  // Copy the template below, paste it above this comment, and fill it in.
-  // Remember: correct: 0 = option a, 1 = option b, 2 = option c, 3 = option d.
-  // ===================================================================
-  /*
-  ,
-  
-  */
- {
   id: 3,
   password: "relu-303",
   scenarios: [
@@ -223,7 +85,7 @@ const QUIZ_SETS = [
           correct: 2
         },
         {
-          text: "Node B is the child of A, and node C also has parent A. If node D shares the same parent as B and C, how many direct children does A have?",
+          text: "Consider a tree where A has direct children B, C, and D. How many direct children does A have?",
           options: ["1", "2", "3", "4"],
           correct: 2
         }
@@ -283,13 +145,13 @@ const QUIZ_SETS = [
       text: null,
       questions: [
         {
-          text: "In the tree above, nodes G and H both share the same parent. If G and H are grandchildren of A, how many direct children does their parent have?",
+          text: "Consider a tree where D has children G and H. How many direct children does D have?",
           options: ["1", "2", "3", "4"],
           correct: 1
         },
         {
           text: "In the tree A → B,C,D; B → E,F; D → G,H; G → I,J, how many leaf nodes are present?",
-          options: ["4", "5", "2", "1"],
+          options: ["6", "5", "7", "4"],
           correct: 0
         }
       ]
@@ -681,6 +543,660 @@ const QUIZ_SETS = [
           text: "An empty queue performs Enqueue(10), Enqueue(20), Enqueue(30), Dequeue(). What is the sum of the elements remaining?",
           options: ["60", "50", "40", "30"],
           correct: 1
+        }
+      ]
+    }
+  ]
+},
+{
+  id: 11,
+  password: "relu-1111",
+  scenarios: [
+    {
+      title: "📱 College Attendance App",
+      text: "A college introduces an app to record daily attendance. Each class has a list of students who are present. The teacher marks students one by one during the class. At the end, the app shows the attendance percentage. Students can check their attendance for different subjects. The app also stores the names of all subjects. Some students change sections during the semester. The college has departments, sections, and different classes. The administration wants to organize this information clearly. The app is used by hundreds of students every day.",
+      questions: [
+        {
+          text: "If a class has 60 students, which data structure can store their attendance values using student positions?",
+          options: ["Tree", "Graph", "Linked List", "Array"],
+          correct: 3
+        },
+        {
+          text: "If the teacher wants to find the 15th student's attendance directly, which data structure is suitable?",
+          options: ["Tree", "Graph", "Linked List", "Array"],
+          correct: 3
+        },
+        {
+          text: "If the college structure is College → Department → Section → Class, which data structure can represent it?",
+          options: ["Queue", "Stack", "String", "Tree"],
+          correct: 3
+        }
+      ]
+    },
+    {
+      title: "🍿 Movie Streaming App",
+      text: "A student opens a movie streaming application after college. The app displays a list of recently watched movies. The student selects movies and adds them to a watchlist. New movies can be added to the watchlist. Movies can also be removed when the student loses interest. The app stores movie titles and descriptions. The student moves between different screens while browsing. They can return to the previous screen using the Back button. Movies are also grouped into categories and subcategories. The application needs to organize all this information.",
+      questions: [
+        {
+          text: "What should be used to store the title \"RRR\" as text?",
+          options: ["Tree", "Graph", "String", "Stack"],
+          correct: 2
+        },
+        {
+          text: "If the student visits Home → Movie → Actor → Reviews and presses Back, which data structure helps return to the previous screen?",
+          options: ["Linked List", "Stack", "String", "Queue"],
+          correct: 1
+        },
+        {
+          text: "If movies are organized as Movies → Action → Indian Action Movies, which data structure represents this arrangement?",
+          options: ["Graph", "Stack", "Tree", "String"],
+          correct: 2
+        }
+      ]
+    },
+    {
+      title: "Numericals",
+      text: null,
+      questions: [
+        {
+          text: "A queue initially contains 4 elements. Perform 6 Enqueue operations and 3 Dequeue operations. How many elements are left?",
+          options: ["4", "6", "7", "8"],
+          correct: 2
+        },
+        {
+          text: "Given [10, 20, 30, 40, 50, 60], what is the average of the first 4 elements?",
+          options: ["30", "25", "35", "40"],
+          correct: 1
+        }
+      ]
+    }
+  ]
+},
+
+{
+  id: 12,
+  password: "relu-1212",
+  scenarios: [
+    {
+      title: "🚌 College Bus Service",
+      text: "A college operates several buses for students. Students arrive at the bus stop before college starts. They wait for their buses in separate lines. Students who arrive earlier normally board earlier. Each bus has a fixed number of seats. The app stores the seat numbers of each bus. Students have names and roll numbers. Different buses travel through different stops. Some stops are shared by multiple buses. The college wants to manage the entire bus service.",
+      questions: [
+        {
+          text: "If 50 students are waiting for Bus 1, how should their waiting order be maintained?",
+          options: ["Tree", "Stack", "Queue", "Graph"],
+          correct: 2
+        },
+        {
+          text: "How can the app represent Bus Stop A connected to B, B connected to C, and C connected to D?",
+          options: ["Queue", "Stack", "String", "Graph"],
+          correct: 3
+        },
+        {
+          text: "Which data structure can store a student's name such as \"Rahul\"?",
+          options: ["String", "Array", "Linked List", "Tree"],
+          correct: 0
+        }
+      ]
+    },
+    {
+      title: "🛍️ College Merchandise Store",
+      text: "A college opens an online store for students. Students can buy T-shirts, bags, notebooks, and hoodies. The store displays products in different categories. Each product has a name and description. Students can add products to their cart. Products can be added or removed while shopping. The store receives many orders every minute. Orders are prepared one after another. The college also has categories and subcategories for products. The system needs to manage products and orders efficiently.",
+      questions: [
+        {
+          text: "A cart contains T-shirt → Bag → Notebook. If Notebook is removed, which data structure can easily connect Bag directly to the next item?",
+          options: ["Tree", "Graph", "Linked List", "Array"],
+          correct: 2
+        },
+        {
+          text: "If orders are prepared in the order they arrive, which data structure is suitable?",
+          options: ["Queue", "Tree", "Stack", "Graph"],
+          correct: 0
+        },
+        {
+          text: "If products are arranged as Store → Clothing → T-shirts, which data structure represents this hierarchy?",
+          options: ["Tree", "Stack", "String", "Array"],
+          correct: 0
+        }
+      ]
+    },
+    {
+      title: "Numericals",
+      text: null,
+      questions: [
+        {
+          text: "An empty stack performs Push(5), Push(10), Push(15), Pop(), Pop(), Push(20), Push(25). What is the sum of all elements currently in the stack?",
+          options: ["45", "30", "50", "55"],
+          correct: 2
+        },
+        {
+          text: "Given [4, 8, 12, 16, 20, 24], what is the sum of elements at even indexes using 0-based indexing?",
+          options: ["36", "48", "50", "42"],
+          correct: 0
+        }
+      ]
+    }
+  ]
+},
+
+{
+  id: 13,
+  password: "relu-1313",
+  scenarios: [
+    {
+      title: "🎤 College Cultural Fest",
+      text: "Students are organizing a cultural fest at their college. There are events such as dance, singing, drama, and quiz competitions. Students register for different events. Each event has a list of registered students. Students arrive at the registration desk before their events. They are handled one after another. The organizers store the names of the participants. Some students participate in multiple events. Different events are connected through the same student groups. The organizers need to keep track of all participants.",
+      questions: [
+        {
+          text: "Which data structure can store the names of participants in an event?",
+          options: ["Array", "Linked List", "Queue", "Stack"],
+          correct: 0
+        },
+        {
+          text: "Which data structure can manage students waiting at registration?",
+          options: ["Queue", "Linked List", "Tree", "Stack"],
+          correct: 0
+        },
+        {
+          text: "Which data structure can show students connected to multiple events?",
+          options: ["Tree", "Graph", "Queue", "Array"],
+          correct: 1
+        }
+      ]
+    },
+    {
+      title: "🏨 Hotel Booking App",
+      text: "A student is planning a trip with friends. They use an app to book rooms in a hotel. The hotel has several floors. Each floor has several rooms. Rooms are grouped according to room type. The app stores the names of different room types. Many customers send booking requests. The requests need to be handled one after another. Customers can cancel or modify recent booking actions. The app needs to organize all booking information.",
+      questions: [
+        {
+          text: "Which data structure can represent Hotel → Floor → Room?",
+          options: ["Queue", "String", "Tree", "Array"],
+          correct: 2
+        },
+        {
+          text: "Which data structure can handle booking requests in order?",
+          options: ["Stack", "Queue", "String", "Tree"],
+          correct: 1
+        },
+        {
+          text: "Which data structure can keep track of recent booking actions?",
+          options: ["Array", "String", "Stack", "Queue"],
+          correct: 2
+        }
+      ]
+    },
+    {
+      title: "Numericals",
+      text: null,
+      questions: [
+        {
+          text: "Given [5, 10, 15, 20, 25], if the first two elements are removed and 30, 35 are added at the end, what is the new array?",
+          options: [
+            "[15,20,25,30,35]",
+            "[5,10,15,20,25]",
+            "[10,15,20,25,30]",
+            "[20,25,30,35,40]"
+          ],
+          correct: 0
+        },
+        {
+          text: "A stack contains [10, 20, 30]. How many operations are required to change it to [10, 20, 40]?",
+          options: ["1", "2", "3", "4"],
+          correct: 1
+        }
+      ]
+    }
+  ]
+},
+
+{
+  id: 14,
+  password: "relu-1414",
+  scenarios: [
+    {
+      title: "📸 College Photography Club",
+      text: "A college photography club collects photos from students. Each student submits several photos. The club stores the photo numbers in submission order. Students can submit new photos throughout the year. Old photos may also be removed from the collection. Each photo has a caption written by the student. The club receives many submissions during college events. The submissions are reviewed one by one. Students can also be connected through photography teams. The club wants to organize all submissions efficiently.",
+      questions: [
+        {
+          text: "Which data structure can store captions such as \"College Fest Day 1\"?",
+          options: ["Array", "Queue", "String", "Stack"],
+          correct: 2
+        },
+        {
+          text: "If photo numbers are stored as 101, 102, 103, 104, which data structure allows direct access to the third photo?",
+          options: ["Graph", "Tree", "Array", "String"],
+          correct: 2
+        },
+        {
+          text: "If students are connected based on photography teams, which data structure can represent those relationships?",
+          options: ["String", "Tree", "Graph", "Linked List"],
+          correct: 2
+        }
+      ]
+    },
+    {
+      title: "🏦 Bank Customer Service",
+      text: "A bank has a customer service counter for students. Many students visit the counter to solve account-related problems. Customers wait until their turn arrives. The bank handles customers in their arrival order. Each customer has a name and account details. The bank stores the names of customers. The bank has branches in different cities. Branches are connected through different routes. The system also keeps track of recent service actions. The bank wants to manage customer service efficiently.",
+      questions: [
+        {
+          text: "If a customer performs Check Balance → Print Statement → Update Details, and wants to cancel the latest action first, which data structure is useful?",
+          options: ["String", "Stack", "Tree", "Queue"],
+          correct: 1
+        },
+        {
+          text: "How can branches connected by roads be represented?",
+          options: ["String", "Array", "Graph", "Tree"],
+          correct: 2
+        },
+        {
+          text: "If 10 customers are waiting, which data structure decides who is served next?",
+          options: ["Array", "Queue", "Tree", "Stack"],
+          correct: 1
+        }
+      ]
+    },
+    {
+      title: "Numericals",
+      text: null,
+      questions: [
+        {
+          text: "Consider a tree where A is the root, B, C, and D are children of A, B has E and F, D has G and H, and G has I and J. What is the depth of node I if the root A has depth 0?",
+          options: ["2", "4", "3", "5"],
+          correct: 2
+        },
+        {
+          text: "In the same tree, how many nodes are at depth 2?",
+          options: ["3", "4", "2", "1"],
+          correct: 1
+        }
+      ]
+    }
+  ]
+},
+
+{
+  id: 15,
+  password: "relu-1515",
+  scenarios: [
+    {
+      title: "🍕 Food Delivery Rider App",
+      text: "A food delivery company has many delivery riders. Each rider receives food orders from restaurants. Orders are assigned to riders throughout the day. A rider completes one delivery and then moves to another. The app stores the names of restaurants and customers. New delivery requests keep arriving. The system needs to process available requests in order. Restaurants are located at different places in the city. Roads connect restaurants, customer locations, and delivery areas. The company wants to organize these locations and requests.",
+      questions: [
+        {
+          text: "How can the app store a restaurant name such as \"Spice Kitchen\"?",
+          options: ["Array", "Graph", "Linked List", "String"],
+          correct: 3
+        },
+        {
+          text: "Which data structure can show roads connecting restaurants and customer locations?",
+          options: ["Tree", "Graph", "Array", "Stack"],
+          correct: 1
+        },
+        {
+          text: "If delivery requests are handled in the order received, which data structure is suitable?",
+          options: ["Array", "Stack", "Queue", "Linked List"],
+          correct: 2
+        }
+      ]
+    },
+    {
+      title: "🧑‍💻 Coding Competition",
+      text: "A college conducts a programming competition. Students register before the competition begins. Their names are recorded in registration order. The competition contains several rounds. Each round contains several problems. Problems are organized from a main round into smaller sections. Students submit answers throughout the competition. The system receives submissions continuously. Students can also view previous submissions. The organizers need to manage all competition information.",
+      questions: [
+        {
+          text: "If the names of 100 registered students need to be stored in registration order, which data structure is suitable?",
+          options: ["Array", "Stack", "Queue", "Linked List"],
+          correct: 0
+        },
+        {
+          text: "If the competition is organized as Round → Section → Problem, which data structure represents it?",
+          options: ["Array", "Stack", "Tree", "Linked List"],
+          correct: 2
+        },
+        {
+          text: "If submissions arrive continuously and must be handled in the same order, which data structure is suitable?",
+          options: ["Array", "Stack", "Queue", "Linked List"],
+          correct: 2
+        }
+      ]
+    },
+    {
+      title: "Numericals",
+      text: null,
+      questions: [
+        {
+          text: "Given [10, 20, 30, 40, 50], find the average of the array and count how many elements are greater than the average.",
+          options: ["30,2", "40,1", "20,3", "35,2"],
+          correct: 0
+        },
+        {
+          text: "A stack initially contains 3 elements. If 5 elements are pushed and 4 elements are popped, how many elements remain?",
+          options: ["5", "4", "3", "2"],
+          correct: 1
+        }
+      ]
+    }
+  ]
+},
+
+{
+  id: 16,
+  password: "relu-1616",
+  scenarios: [
+    {
+      title: "🏋️ College Gym",
+      text: "A college gym has many students using its equipment. Students register before using certain equipment. Some equipment can be used by only one student at a time. Students wait when the equipment is occupied. The gym stores the names of students using each machine. The equipment is divided into areas such as cardio and weights. Each area contains different machines. Students can move between different areas. The gym also keeps a list of available machines. The management wants to organize this information.",
+      questions: [
+        {
+          text: "If students are waiting for a treadmill, which data structure can manage their waiting order?",
+          options: ["Queue", "Array", "String", "Stack"],
+          correct: 0
+        },
+        {
+          text: "How can the gym represent Gym → Cardio → Treadmill?",
+          options: ["Graph", "Tree", "String", "Stack"],
+          correct: 1
+        },
+        {
+          text: "Which data structure can store the name of the student currently using a machine?",
+          options: ["Queue", "Array", "String", "Stack"],
+          correct: 2
+        }
+      ]
+    },
+    {
+      title: "📚 Online Learning Platform",
+      text: "Students use an online learning platform for their courses. Each course contains several lessons. Lessons are divided into smaller topics. The platform displays the course content in order. Students can save the names of completed lessons. New lessons are added regularly. Students can remove courses they no longer study. The platform also receives quiz submissions from many students. Submissions are processed as they arrive. The platform needs to organize courses and student activity.",
+      questions: [
+        {
+          text: "How can the platform represent Course → Lesson → Topic?",
+          options: ["Queue", "Array", "String", "Tree"],
+          correct: 3
+        },
+        {
+          text: "If quiz submissions are handled in the order received, which data structure should be used?",
+          options: ["Queue", "Array", "String", "Stack"],
+          correct: 0
+        },
+        {
+          text: "Which data structure can store a sequence of lesson numbers such as 1, 2, 3, 4, 5?",
+          options: ["Queue", "Array", "Graph", "Tree"],
+          correct: 1
+        }
+      ]
+    },
+    {
+      title: "Numericals",
+      text: null,
+      questions: [
+        {
+          text: "A queue contains [10, 20, 30, 40]. After one Dequeue(), which element remains at the front?",
+          options: ["30", "20", "10", "40"],
+          correct: 1
+        },
+        {
+          text: "Consider a graph with edges A-B, A-C, B-D, C-D, D-E, and D-F. What is the minimum number of edges needed to travel from A to F?",
+          options: ["2", "3", "1", "4"],
+          correct: 1
+        }
+      ]
+    }
+  ]
+},
+
+{
+  id: 17,
+  password: "relu-1717",
+  scenarios: [
+    {
+      title: "🏠 Apartment Management App",
+      text: "A group of students lives in an apartment building. The building has several floors. Each floor has several apartments. Each apartment has a list of residents. The management app stores resident names. New residents may move into apartments. Some residents may move out. Visitors wait at the reception before entering. The building also has different entrances connected to common areas. The management wants to organize all this information.",
+      questions: [
+        {
+          text: "Which data structure can represent Building → Floor → Apartment?",
+          options: ["Tree", "Graph", "Linked List", "Queue"],
+          correct: 0
+        },
+        {
+          text: "If residents are frequently added or removed from an apartment's list, which data structure can be useful?",
+          options: ["Array", "Stack", "Queue", "Linked List"],
+          correct: 3
+        },
+        {
+          text: "How can the different entrances and common areas connected by paths be represented?",
+          options: ["Graph", "Linked List", "Tree", "String"],
+          correct: 0
+        }
+      ]
+    },
+    {
+      title: "🚆 Railway Reservation",
+      text: "A student travels home by train during the holidays. The railway app shows available seats for a train. Each train has several coaches. Each coach has many seats. The app stores passenger names. Many passengers make booking requests. Requests are received throughout the day. The railway system processes requests in order. Different stations are connected by railway tracks. The app helps passengers understand the available routes.",
+      questions: [
+        {
+          text: "Which data structure can store seat numbers such as 1, 2, 3, 4... for a coach?",
+          options: ["Stack", "Tree", "String", "Array"],
+          correct: 3
+        },
+        {
+          text: "Which data structure can represent railway stations connected by tracks?",
+          options: ["Tree", "Graph", "Array", "Stack"],
+          correct: 1
+        },
+        {
+          text: "Which data structure can store a passenger name such as \"Ananya\"?",
+          options: ["Array", "Stack", "String", "Tree"],
+          correct: 2
+        }
+      ]
+    },
+    {
+      title: "Numericals",
+      text: null,
+      questions: [
+        {
+          text: "A queue contains [10, 20, 30, 40, 50]. How many Dequeue() operations are needed to make 40 the front element?",
+          options: ["3", "2", "1", "4"],
+          correct: 0
+        },
+        {
+          text: "Perform Push(10), Push(20), Pop(), Push(30), Push(40), Pop(). How many elements remain in the stack?",
+          options: ["3", "2", "4", "1"],
+          correct: 1
+        }
+      ]
+    }
+  ]
+},
+
+{
+  id: 18,
+  password: "relu-1818",
+  scenarios: [
+    {
+      title: "🏪 Supermarket Billing",
+      text: "A student visits a supermarket after college. The store has hundreds of products. Each product has a name and price. Products are arranged into categories. A customer selects several products for their shopping basket. At the billing counter, customers wait in a line. The first customer in line is served first. The store also keeps product information organized by category. New products can be added to the store. The billing system handles many customers every evening.",
+      questions: [
+        {
+          text: "Which data structure can represent Store → Category → Product?",
+          options: ["Queue", "Graph", "Tree", "Array"],
+          correct: 2
+        },
+        {
+          text: "If customers are served according to their arrival order, which data structure is suitable?",
+          options: ["Array", "Stack", "String", "Queue"],
+          correct: 3
+        },
+        {
+          text: "Which data structure can store product names and descriptions?",
+          options: ["String", "Linked List", "Array", "Queue"],
+          correct: 0
+        }
+      ]
+    },
+    {
+      title: "🎮 Gaming Tournament",
+      text: "A college conducts a gaming tournament. Students register for different games. Each game has several players. Players can join teams with other students. The system stores the names of registered players. Players wait for their match to begin. Matches are started in the order they are scheduled. A player may be connected to several teammates. Some players participate in more than one game. The organizers need to manage players, teams, and matches.",
+      questions: [
+        {
+          text: "If Rahul is connected to Arjun, Priya, and Kiran as teammates, which data structure can represent these connections?",
+          options: ["Tree", "Graph", "Array", "Stack"],
+          correct: 1
+        },
+        {
+          text: "If players wait for their scheduled matches, which data structure can manage them?",
+          options: ["Queue", "Array", "Linked List", "Stack"],
+          correct: 0
+        },
+        {
+          text: "Which data structure can store the usernames of the players?",
+          options: ["Queue", "String", "Linked List", "Stack"],
+          correct: 1
+        }
+      ]
+    },
+    {
+      title: "Numericals",
+      text: null,
+      questions: [
+        {
+          text: "Perform Enqueue(5), Enqueue(10), Enqueue(15), Dequeue(), Enqueue(20). What is the sum of the elements in the queue?",
+          options: ["45", "35", "40", "30"],
+          correct: 0
+        },
+        {
+          text: "Given [15, 20, 25, 30, 35, 40], find the sum of the last 3 elements.",
+          options: ["105", "110", "90", "95"],
+          correct: 0
+        }
+      ]
+    }
+  ]
+},
+
+{
+  id: 19,
+  password: "relu-1919",
+  scenarios: [
+    {
+      title: "🏫 School Timetable App",
+      text: "A school creates an app for student timetables. Each day has several periods. Each period has a subject. The subjects are displayed in their scheduled order. The app stores subject names. Different classes have different timetables. The school has multiple departments and classes. The structure is organized from school to department to class. Teachers update the timetable regularly. Students use the app to check their daily schedule.",
+      questions: [
+        {
+          text: "Which data structure can store Monday's subjects in their period order?",
+          options: ["Tree", "Stack", "Graph", "Array"],
+          correct: 3
+        },
+        {
+          text: "Which data structure can represent School → Department → Class?",
+          options: ["Graph", "Array", "Tree", "String"],
+          correct: 2
+        },
+        {
+          text: "Which data structure can store the text \"Mathematics\"?",
+          options: ["String", "Stack", "Graph", "Array"],
+          correct: 0
+        }
+      ]
+    },
+    {
+      title: "🎫 Concert Ticket Booking",
+      text: "A group of students wants to attend a college music concert. They open an online ticket booking system. The system shows seats arranged by rows. Students select seats from the available list. Many students try to book tickets at the same time. Booking requests are received continuously. The system handles requests in the order they arrive. Each ticket contains a seat number and customer name. The concert hall has different sections and rows. The system needs to manage the bookings efficiently.",
+      questions: [
+        {
+          text: "Which data structure can store the seat numbers of Row A in order?",
+          options: ["String", "Stack", "Array", "Queue"],
+          correct: 2
+        },
+        {
+          text: "If booking requests are handled one at a time in arrival order, which data structure is suitable?",
+          options: ["String", "Tree", "Queue", "Graph"],
+          correct: 2
+        },
+        {
+          text: "Which data structure can store the customer's name on a ticket?",
+          options: ["String", "Graph", "Stack", "Queue"],
+          correct: 0
+        }
+      ]
+    },
+    {
+      title: "Numericals",
+      text: null,
+      questions: [
+        {
+          text: "A queue contains [10, 20, 30, 40, 50]. How many Dequeue() operations are needed to make 40 the front element?",
+          options: ["3", "2", "4", "1"],
+          correct: 0
+        },
+        {
+          text: "A queue initially contains 10 elements. 7 are added and 4 are removed. How many elements remain?",
+          options: ["13", "12", "11", "10"],
+          correct: 0
+        }
+      ]
+    }
+  ]
+},
+
+{
+  id: 20,
+  password: "relu-2020",
+  scenarios: [
+    {
+      title: "🧑‍⚕️ Doctor Appointment App",
+      text: "A student uses an app to book a doctor's appointment. The hospital has several departments. Each department has several doctors. Doctors have different appointment schedules. Patients enter their names while booking appointments. Many patients may request appointments during the day. The hospital handles requests according to their scheduled order. Departments contain different types of doctors. The app shows the hospital's department structure. The system needs to manage doctors and patient appointments.",
+      questions: [
+        {
+          text: "Which data structure can represent Hospital → Department → Doctor?",
+          options: ["Tree", "Graph", "String", "Stack"],
+          correct: 0
+        },
+        {
+          text: "Which data structure can store the patient names?",
+          options: ["String", "Queue", "Tree", "Stack"],
+          correct: 0
+        },
+        {
+          text: "If appointment requests are handled in the order they are received, which data structure is suitable?",
+          options: ["Tree", "Queue", "Graph", "String"],
+          correct: 1
+        }
+      ]
+    },
+    {
+      title: "🌳 City Park Navigation",
+      text: "A large city park has many areas for visitors. There is a main entrance leading to several sections. Each section contains smaller areas such as gardens and play zones. Visitors can move from one area to another. Some areas have multiple paths connecting them. The park app stores the names of all areas. Visitors choose different routes to reach their destination. The app shows which areas are connected by paths. New areas may be added to the park later. The navigation system needs to represent the entire park clearly.",
+      questions: [
+        {
+          text: "Which data structure can represent Park → Section → Garden/Play Zone?",
+          options: ["Graph", "Tree", "Queue", "Stack"],
+          correct: 1
+        },
+        {
+          text: "Which data structure can represent multiple paths between different park areas?",
+          options: ["Graph", "Tree", "String", "Stack"],
+          correct: 0
+        },
+        {
+          text: "Which data structure can store names such as \"Rose Garden\" and \"Children's Park\"?",
+          options: ["Tree", "Graph", "String", "Stack"],
+          correct: 2
+        }
+      ]
+    },
+    {
+      title: "Numericals",
+      text: null,
+      questions: [
+        {
+          text: "A queue initially contains 4 elements. Perform 6 Enqueue operations and 3 Dequeue operations. How many elements are left?",
+          options: ["6", "7", "3", "5"],
+          correct: 1
+        },
+        {
+          text: "An empty stack performs Push(10), Push(20), Push(30), Pop(). What is the element at the top?",
+          options: ["20", "10", "30", "Empty"],
+          correct: 0
         }
       ]
     }
